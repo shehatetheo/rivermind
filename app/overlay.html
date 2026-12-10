@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+  :root {
+    --green: #30D158;
+    /* Everything scales with the tracked window's width. 1287px is the
+       width the mockups in design/ were drawn at (at 1x). */
+    --u: calc(100vw / 1287);
+  }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: transparent;
+    overflow: hidden;
+    font-family: -apple-system, "Helvetica Neue", sans-serif;
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  .wordmark {
+    position: fixed;
+    left: calc(20 * var(--u));
+    bottom: calc(12 * var(--u));
+    font-family: "Helvetica Neue", sans-serif;
+    font-weight: 500;
+    font-size: max(16px, calc(33 * var(--u)));
+    line-height: 1;
+    letter-spacing: -0.045em;
+    color: rgba(255, 255, 255, 0.7);
+  }
+</style>
+</head>
+<body>
+  <div class="wordmark">RiverMind</div>
+</body>
+</html>

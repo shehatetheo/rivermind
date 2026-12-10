@@ -1,0 +1,17 @@
+{
+  "name": "rivermind",
+  "version": "0.1.0",
+  "description": "Poker broadcast analysis overlay for macOS. Study tool only.",
+  "main": "app/main.js",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && cd sidecar && uv sync",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}

@@ -1,0 +1,13 @@
+[project]
+name = "rivermind-sidecar"
+version = "0.1.0"
+description = "RiverMind vision and math sidecar"
+# Pinned to 3.12 because OpenCV / MediaPipe wheels lag behind the newest Python.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "websockets>=14",
+    "pyobjc-framework-Quartz>=10",
+]
+
+[tool.uv]
+package = false
